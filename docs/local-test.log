@@ -1,0 +1,56 @@
+test_broken_and_ready_workflow (test_cli.CLITests.test_broken_and_ready_workflow) ... ok
+test_display_filter_keeps_full_report (test_cli.CLITests.test_display_filter_keeps_full_report) ... ok
+test_input_missing (test_cli.CLITests.test_input_missing) ... ok
+test_no_output_inside_export (test_cli.CLITests.test_no_output_inside_export) ... ok
+test_absolute_escape (test_core.Tests.test_absolute_escape) ... ok
+test_alt (test_core.Tests.test_alt) ... ok
+test_backslashes_unsafe (test_core.Tests.test_backslashes_unsafe) ... ok
+test_base_is_blocker (test_core.Tests.test_base_is_blocker) ... ok
+test_basic_metadata (test_core.Tests.test_basic_metadata) ... ok
+test_binary_not_parsed (test_core.Tests.test_binary_not_parsed) ... ok
+test_broken_aria_labelledby (test_core.Tests.test_broken_aria_labelledby) ... ok
+test_clean (test_core.Tests.test_clean) ... ok
+test_compare (test_core.Tests.test_compare) ... ok
+test_duplicate_id (test_core.Tests.test_duplicate_id) ... ok
+test_encoded_escape (test_core.Tests.test_encoded_escape) ... ok
+test_external_secret_not_reported (test_core.Tests.test_external_secret_not_reported) ... ok
+test_file_scheme_unsafe (test_core.Tests.test_file_scheme_unsafe) ... ok
+test_finding_cap (test_core.Tests.test_finding_cap) ... ok
+test_formaction_override (test_core.Tests.test_formaction_override) ... ok
+test_html_bad_encoding (test_core.Tests.test_html_bad_encoding) ... ok
+test_insecure_form (test_core.Tests.test_insecure_form) ... ok
+test_javascript_scheme_unsafe (test_core.Tests.test_javascript_scheme_unsafe) ... ok
+test_labels (test_core.Tests.test_labels) ... ok
+test_legacy_anchor (test_core.Tests.test_legacy_anchor) ... ok
+test_link_fragment (test_core.Tests.test_link_fragment) ... ok
+test_link_resolution_no_traversal (test_core.Tests.test_link_resolution_no_traversal) ... ok
+test_local_query_ignored (test_core.Tests.test_local_query_ignored) ... ok
+test_missing_form_action (test_core.Tests.test_missing_form_action) ... ok
+test_missing_fragment (test_core.Tests.test_missing_fragment) ... ok
+test_missing_target (test_core.Tests.test_missing_target) ... ok
+test_no_private_directories (test_core.Tests.test_no_private_directories) ... ok
+test_non_html_fragment_review (test_core.Tests.test_non_html_fragment_review) ... ok
+test_password_get (test_core.Tests.test_password_get) ... ok
+test_password_post (test_core.Tests.test_password_post) ... ok
+test_percent_encoded_space (test_core.Tests.test_percent_encoded_space) ... ok
+test_placeholder_todo (test_core.Tests.test_placeholder_todo) ... ok
+test_placeholder_visible_not_script (test_core.Tests.test_placeholder_visible_not_script) ... ok
+test_receipt_blocker (test_core.Tests.test_receipt_blocker) ... ok
+test_receipt_clean (test_core.Tests.test_receipt_clean) ... ok
+test_receipt_dirty_source (test_core.Tests.test_receipt_dirty_source) ... ok
+test_receipt_tampered_report (test_core.Tests.test_receipt_tampered_report) ... ok
+test_receipt_unknown_ack (test_core.Tests.test_receipt_unknown_ack) ... ok
+test_receipt_warning_ack (test_core.Tests.test_receipt_warning_ack) ... ok
+test_ref_cap (test_core.Tests.test_ref_cap) ... ok
+test_repeatable (test_core.Tests.test_repeatable) ... ok
+test_root_absolute_directory (test_core.Tests.test_root_absolute_directory) ... ok
+test_root_index_required (test_core.Tests.test_root_index_required) ... ok
+test_size_limit (test_core.Tests.test_size_limit) ... ok
+test_source_hash_changes_asset (test_core.Tests.test_source_hash_changes_asset) ... ok
+test_symlink_never_followed (test_core.Tests.test_symlink_never_followed) ... ok
+test_valid_aria_labelledby (test_core.Tests.test_valid_aria_labelledby) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 1.117s
+
+OK

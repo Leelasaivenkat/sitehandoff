@@ -1,0 +1,38 @@
+site$ python -m sitehandoff scan examples/broken --severity blocker --out "$D/broken.json"
+
+SITEHANDOFF  |  STATIC RELEASE PREFLIGHT
+Files: 2  HTML: 2  Local refs: 4  External unverified: 1
+6 BLOCKER(S)  |  9 WARNING(S)  |  abc733f4c3efe350
+BLOCKER MISSING_FRAGMENT     index.html:4 [9de6edc8bd26a563]
+         Correct the fragment or add its target id/name.
+BLOCKER MISSING_TARGET       index.html:4 [e69b408d9acc9212]
+         Correct the path or include the target file.
+BLOCKER MISSING_TARGET       index.html:5 [d92e10040b69e150]
+         Correct the path or include the target file.
+BLOCKER DUPLICATE_ID         index.html:7 [eeaa6208581ce770]
+         Assign unique IDs and update references.
+BLOCKER FORM_INSECURE        index.html:8 [3b60efe6dff73920]
+         Use the intended HTTPS submission endpoint; do not expose user data.
+BLOCKER PASSWORD_GET         index.html:8 [2e623e78c92f079e]
+         Use POST over HTTPS and a properly designed authentication flow.
+No network requests. No HTML/JS executed. Manual review still required.
+site$ python -m sitehandoff receipt examples/broken "$D/broken.json" --reviewer Demo --out "$D/blocked.json"
+Error: Resolve all blockers before a receipt can be generated.
+site$ python -m sitehandoff scan examples/ready --out "$D/ready.json"
+
+SITEHANDOFF  |  STATIC RELEASE PREFLIGHT
+Files: 2  HTML: 2  Local refs: 3  External unverified: 1
+0 BLOCKER(S)  |  1 WARNING(S)  |  6cf957b77d21190e
+WARNING REVIEWS_EXTERNAL     .:1 [9fa0ae19a6cdf3f8]
+         Verify external destinations manually with the intended environment.
+No network requests. No HTML/JS executed. Manual review still required.
+site$ python -m sitehandoff compare "$D/broken.json" "$D/ready.json"
+Comparison: 0 new | 14 resolved | 1 unchanged
+site$ python -m sitehandoff receipt examples/ready "$D/ready.json" --reviewer Demo --ack 9fa0ae19a6cdf3f8 --out "$D/receipt.json"
+Source-bound preflight receipt saved (not deployment authorization).
+site$ python -m unittest discover -s tests -q
+----------------------------------------------------------------------
+Ran 51 tests in 1.264s
+
+OK
+site$ 

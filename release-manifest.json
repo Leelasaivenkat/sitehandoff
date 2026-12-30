@@ -1,0 +1,96 @@
+{
+  "name": "SiteHandoff",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 451,
+      "sha256": "0c5593e49fb11e17f34fd11321ed42935870daffd7f4a193c122324c929066af"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 72,
+      "sha256": "9a3b4f7ec2e0d8ea6cf3470b00892d754798c33b61e0db6c9b604a21bc157f94"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "9df4cf16da13c0d16e5703fa0641ebd048da3ce2c77fba5f331f980138387087"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7637,
+      "sha256": "f4f80abae8e5130a8ecf0399e793ef21879e10ab160e22e9525c31b8c6b129d0"
+    },
+    {
+      "path": "docs/demo-transcript.txt",
+      "bytes": 2104,
+      "sha256": "da30cac139656c412aa7b171e4acb06bbaa87b5ca8a29bd3f258392534564bf2"
+    },
+    {
+      "path": "docs/demo.mp4",
+      "bytes": 898508,
+      "sha256": "07cce7635fd40678dbecfa45f3ec9a21e2c9b61d78f2ecdf43366f4633ded435"
+    },
+    {
+      "path": "docs/local-test.log",
+      "bytes": 3748,
+      "sha256": "5a6852c0ead8c31718ae532351b6ac9a93b761a5479be0eed43617a72b2821fc"
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 1969,
+      "sha256": "85710a444be9841f28b3f25ef86b4c24b68e258af277fe6f6ab7eff6fe09da28"
+    },
+    {
+      "path": "examples/broken/docs/services.html",
+      "bytes": 284,
+      "sha256": "80c1d1d50ba1f81c684915a6b167d7dcee7155f531fba0c34e0f6236292df052"
+    },
+    {
+      "path": "examples/broken/index.html",
+      "bytes": 594,
+      "sha256": "7a8b3d1f69c3d9fed308658fed499044c3338f8ae6a6edada4ab4ed997de5ce5"
+    },
+    {
+      "path": "examples/ready/docs/services.html",
+      "bytes": 345,
+      "sha256": "aa6fc7eacaac1dc2d098030f67fd58f30920320e4ca80e27418021dde477bf49"
+    },
+    {
+      "path": "examples/ready/index.html",
+      "bytes": 690,
+      "sha256": "97c034816bc7d6a6a915cd44587f993d1ce31dbdd8c640a4c9529a42e21a387f"
+    },
+    {
+      "path": "scripts/capture_demo.py",
+      "bytes": 6674,
+      "sha256": "cf0e44a6aeafdad7c44acf24d37c7eddb98f1c654b673c7729f3fbf4d1806510"
+    },
+    {
+      "path": "sitehandoff/__init__.py",
+      "bytes": 22,
+      "sha256": "20c8e430ededc2143396e553a3c67aac4ec483ef54efdfcb18a31cb162ca0646"
+    },
+    {
+      "path": "sitehandoff/__main__.py",
+      "bytes": 3126,
+      "sha256": "b22d8cfadd56ad9038c9557f2fd915c499b6c47b4d5195fb6a8ddef14baccdc8"
+    },
+    {
+      "path": "sitehandoff/core.py",
+      "bytes": 17000,
+      "sha256": "cff3b1dc5eb036eac4ac207825f4a540587e688e29537dbed6763f09cb9e2a29"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 2077,
+      "sha256": "c1e24e0890e04b412bd7ea2a6d794a8b095d71e9bdb08f78ada2781e2a4ebb6f"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 9036,
+      "sha256": "827bc11f2e72fb6f604367f9c26d8e1f914302c973628964329c593fcdef55b9"
+    }
+  ]
+}
